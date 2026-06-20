@@ -8,6 +8,7 @@ import {
   Show,
   UserButton,
 } from "@clerk/nextjs";
+import { shadcn } from "@clerk/ui/themes";
 import "./globals.css";
 import { Button } from "@/components/ui/button";
 
@@ -38,7 +39,11 @@ export default function RootLayout({
       style={{ colorScheme: "dark" }}
     >
       <body className="min-h-full flex flex-col bg-gradient-to-b from-black via-zinc-950 to-black text-foreground">
-        <ClerkProvider>
+        <ClerkProvider
+          appearance={{
+            theme: shadcn,
+          }}
+        >
           <header className="border-b border-white/10 bg-white/5 px-4 py-3 backdrop-blur">
             <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4">
               <Link

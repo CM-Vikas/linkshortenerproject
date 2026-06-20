@@ -10,63 +10,64 @@ export default async function Home() {
   }
 
   return (
-    <div className="flex flex-1 items-center justify-center px-6 py-16 font-sans text-foreground">
-      <main className="flex w-full max-w-3xl flex-col items-center gap-8 text-center">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6">
-          <h1 className="max-w-2xl text-3xl font-semibold leading-10 tracking-tight text-zinc-50 sm:text-4xl">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-xl text-lg leading-8 text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
+    <div className="flex min-h-screen items-center justify-center bg-gradient-to-b from-background/50 to-background px-6 py-16 font-sans text-foreground">
+      <main className="w-full max-w-5xl">
+        <section className="mx-auto flex max-w-4xl flex-col items-center gap-8 text-center">
+          <Image src="/globe.svg" alt="logo" width={96} height={96} priority />
+
+          <div className="space-y-4">
+            <h1 className="text-4xl font-bold leading-tight sm:text-5xl">
+              Shorten links. Track performance. Share everywhere.
+            </h1>
+            <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
+              Create concise, memorable links with built-in analytics, custom aliases,
+              and optional security features — all from a simple dashboard.
+            </p>
+          </div>
+
+          <div className="flex w-full max-w-md gap-4">
             <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-50"
+              href="/sign-up"
+              className="flex w-1/2 items-center justify-center rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground hover:opacity-95"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-foreground/90 md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-white/10 px-5 transition-colors hover:bg-white/10 md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+              Get started
+            </a>
+          </div>
+        </section>
+
+        <section className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="rounded-lg border border-border bg-card/50 p-6 text-center">
+            <div className="mb-3 text-2xl">🔗</div>
+            <h3 className="mb-1 text-lg font-semibold">Instant Short Links</h3>
+            <p className="text-sm text-muted-foreground">
+              Create short URLs in one click with copy-to-clipboard support.
+            </p>
+          </div>
+
+          <div className="rounded-lg border border-border bg-card/50 p-6 text-center">
+            <div className="mb-3 text-2xl">✍️</div>
+            <h3 className="mb-1 text-lg font-semibold">Custom Aliases</h3>
+            <p className="text-sm text-muted-foreground">
+              Choose custom slugs for branded or memorable links.
+            </p>
+          </div>
+
+          <div className="rounded-lg border border-border bg-card/50 p-6 text-center">
+            <div className="mb-3 text-2xl">📊</div>
+            <h3 className="mb-1 text-lg font-semibold">Analytics</h3>
+            <p className="text-sm text-muted-foreground">
+              View clicks, referrers, and trends in the dashboard.
+            </p>
+          </div>
+
+          <div className="rounded-lg border border-border bg-card/50 p-6 text-center">
+            <div className="mb-3 text-2xl">🔒</div>
+            <h3 className="mb-1 text-lg font-semibold">Security & Controls</h3>
+            <p className="text-sm text-muted-foreground">
+              Protect links with passwords, expirations, and access rules.
+            </p>
+          </div>
+        </section>
       </main>
     </div>
   );
