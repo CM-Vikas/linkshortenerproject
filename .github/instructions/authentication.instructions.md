@@ -1,3 +1,6 @@
+---
+description: This file documents the authentication rules and implementation guidance for using Clerk in the app.
+---
 # Clerk Authentication — Instructions
 
 Purpose

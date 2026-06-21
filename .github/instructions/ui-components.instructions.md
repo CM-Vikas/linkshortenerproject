@@ -1,3 +1,6 @@
+---
+description: This file describes the UI component guidelines for the project, specifically focusing on using shadcn UI components.
+---
 # shadcn UI — Instructions
 
 Purpose
